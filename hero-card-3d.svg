@@ -104,7 +104,7 @@
     /* Orbiting Hologram Ring */
     .hologram-ring {
       transform-origin: center;
-      animation: rotateRing 8s linear infinite;
+      animation: rotateRing 9s linear infinite;
     }
     @keyframes rotateRing {
       from { transform: rotate(0deg); }
@@ -113,7 +113,7 @@
 
     /* Neon Pulsing CGPA Text */
     .cgpa-glow {
-      animation: cgpaBreathe 3s ease-in-out infinite alternate;
+      animation: cgpaBreathe 4s ease-in-out infinite alternate;
     }
     @keyframes cgpaBreathe {
       0% { filter: drop-shadow(0 0 2px rgba(65, 105, 225, 0.5)); }
@@ -122,7 +122,7 @@
 
     /* Star Sparkle Glint */
     .sparkle-anim {
-      animation: sparkle 6s ease-in-out infinite;
+      animation: sparkle 7s ease-in-out infinite;
     }
     @keyframes sparkle {
       0%, 22% { opacity: 0; transform: scale(0.2); }
@@ -424,7 +424,7 @@
       <rect x="0" y="0" width="166" height="28" rx="8" fill="#081433" stroke="#4169E1" stroke-width="1" stroke-opacity="0.8" />
       <circle cx="14" cy="14" r="3.5" fill="#6F8FFF" filter="url(#neon-glow)" />
       <circle cx="14" cy="14" r="1.8" fill="#FFFFFF" />
-      <text x="94" y="18" class="mono" font-size="9" font-weight="700" fill="#C5D7FF" text-anchor="middle" letter-spacing="0.4">VERIFIED CERTIFICATES : 9</text>
+      <text x="90" y="15" class="mono" font-size="11" font-weight="800" fill="#C5D7FF" text-anchor="middle" letter-spacing="0.4">VERIFIED CERTIFICATES: 10</text>
     </g>
   </g>
 </svg>
