@@ -62,6 +62,11 @@ jobs:
             rm -f profile-streak.tmp.svg
           fi
 
+      - name: Update 365-Day Diagonal Glow Calendar
+        env:
+          USERNAME: Sohan-2807
+        run: python3 .github/scripts/generate_calendar.py
+
       - name: Commit & Push 3D SVG
         run: |
           git config --local user.email "action@github.com"

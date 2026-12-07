@@ -345,19 +345,19 @@
     </g>
   </g>
 
-  <!-- ==================== RIGHT SECTION: 3D ISOMETRIC CUBE, 9.49 CGPA & CERTIFICATES ==================== -->
+  <!-- ==================== RIGHT SECTION: 3D ISOMETRIC CUBE ==================== -->
   <g transform="translate(620, 24)">
     <!-- Right Container Box -->
     <rect x="0" y="5" width="198" height="196" rx="14" fill="#060c1d" stroke="#162B5C" stroke-width="1.2" />
 
     <!-- Top Label -->
-    <text x="99" y="24" class="mono" font-size="10" font-weight="700" fill="#6F8FFF" text-anchor="middle" letter-spacing="1.2">ACADEMIC HONORS</text>
+    <text x="99" y="28" class="mono" font-size="10" font-weight="700" fill="#6F8FFF" text-anchor="middle" letter-spacing="1.2">AI &amp; ML SYSTEMS</text>
 
     <!-- Ground Shadow Beneath 3D Object -->
-    <ellipse cx="99" cy="88" rx="34" ry="10" fill="#0A1838" class="shadow-pulse" filter="url(#neon-glow)" />
+    <ellipse cx="99" cy="148" rx="42" ry="12" fill="#0A1838" class="shadow-pulse" filter="url(#neon-glow)" />
 
     <!-- 3D Floating Isometric Diamond/Cube -->
-    <g class="iso-float" transform="translate(99, 52)">
+    <g class="iso-float" transform="translate(99, 98) scale(1.2)">
       <!-- Hologram Orbit Ring around 3D Cube -->
       <g class="hologram-ring" transform="translate(0, 0)">
         <ellipse cx="0" cy="0" rx="44" ry="17" fill="none" stroke="#4169E1" stroke-width="1.2" stroke-dasharray="8 6" opacity="0.65" />
@@ -377,54 +377,16 @@
       <circle cx="0" cy="-8" r="4.5" fill="#FFFFFF" filter="url(#intense-glow)" />
       <circle cx="0" cy="-8" r="2.2" fill="#A4CAFE" />
 
-      <!-- Isometric Tassel / Academic Ray -->
+      <!-- Isometric Ray -->
       <line x1="0" y1="-8" x2="27" y2="6" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.9" />
       <circle cx="27" cy="6" r="2.8" fill="#6F8FFF" filter="url(#neon-glow)" />
     </g>
 
-    <!-- 3D CGPA Glass Card -->
-    <g transform="translate(16, 104)">
-      <rect x="0" y="0" width="166" height="48" rx="10" fill="#0b1329" fill-opacity="0.9" stroke="#4169E1" stroke-width="1.2" />
-      
-      <!-- Rolling Odometer Reel -->
-      <g clip-path="url(#cgpa-clip)">
-        <g class="odometer-reel" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif" font-size="28px" font-weight="900" text-anchor="middle" letter-spacing="0.5px">
-          <!-- Step 0 -->
-          <text x="74" y="27" fill="#00E5FF">0.00</text>
-          <!-- Step 1 -->
-          <text x="74" y="65" fill="#00E5FF">1.45</text>
-          <!-- Step 2 -->
-          <text x="74" y="103" fill="#00E5FF">3.20</text>
-          <!-- Step 3 -->
-          <text x="74" y="141" fill="#00E5FF">5.10</text>
-          <!-- Step 4 -->
-          <text x="74" y="179" fill="#00E5FF">6.85</text>
-          <!-- Step 5 -->
-          <text x="74" y="217" fill="#00E5FF">8.20</text>
-          <!-- Step 6 -->
-          <text x="74" y="255" fill="#00E5FF">9.05</text>
-          <!-- Step 7 -->
-          <text x="74" y="293" fill="#00E5FF">9.38</text>
-          <!-- Final Step: 9.49 in bright white with glowing drop shadow -->
-          <text x="74" y="331" fill="#FFFFFF" filter="drop-shadow(0 0 8px rgba(111, 143, 255, 0.95))">9.49</text>
-        </g>
-      </g>
-      
-      <!-- Star Sparkle Glint on Top Right of Number -->
-      <g class="sparkle-anim" transform="translate(116, 16)">
-        <path d="M 0 -7 Q 0 0 7 0 Q 0 0 0 7 Q 0 0 -7 0 Q 0 0 0 -7" fill="#A4CAFE" />
-        <circle cx="0" cy="0" r="1.5" fill="#FFFFFF" />
-      </g>
-
-      <text x="82" y="44" class="mono" font-size="9" font-weight="700" fill="#6F8FFF" text-anchor="middle" letter-spacing="1">CGPA / 10.00</text>
-    </g>
-
-    <!-- Verified Certificates Badge -->
-    <g transform="translate(16, 158)">
-      <rect x="0" y="0" width="166" height="28" rx="8" fill="#081433" stroke="#4169E1" stroke-width="1" stroke-opacity="0.8" />
-      <circle cx="14" cy="14" r="3.5" fill="#6F8FFF" filter="url(#neon-glow)" />
-      <circle cx="14" cy="14" r="1.8" fill="#FFFFFF" />
-      <text x="90" y="15" class="mono" font-size="11" font-weight="800" fill="#C5D7FF" text-anchor="middle" letter-spacing="0.4">VERIFIED CERTIFICATES: 10</text>
+    <!-- Bottom Status Pill -->
+    <g transform="translate(24, 164)">
+      <rect x="0" y="0" width="150" height="24" rx="8" fill="#081433" stroke="#4169E1" stroke-width="1" stroke-opacity="0.7" />
+      <circle cx="14" cy="12" r="3" fill="#00E5FF" filter="url(#neon-glow)" />
+      <text x="82" y="16" class="mono" font-size="9.5" font-weight="700" fill="#C5D7FF" text-anchor="middle" letter-spacing="0.6">BUILD · LEARN · SHIP</text>
     </g>
   </g>
 </svg>

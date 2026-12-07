@@ -23,7 +23,7 @@
 
 ### About Me
 
-I'm **Sohan Thammineni**, a B.Tech Computer Science & Engineering student specializing in **Artificial Intelligence & Machine Learning** at **Lovely Professional University**, holding a **9.49 / 10.00 CGPA**.
+I'm **Sohan Thammineni**, a B.Tech Computer Science & Engineering student specializing in **Artificial Intelligence & Machine Learning** at **Lovely Professional University**.
 
 I enjoy turning complex problems into practical software — my current focus spans **Machine Learning, Data Structures & Algorithms, and offline-first intelligent applications**. I learn by building, experimenting, debugging, and shipping real projects.
 
@@ -45,24 +45,10 @@ I enjoy turning complex problems into practical software — my current focus sp
 
 ---
 
-### 🐍 Contribution Activity
+### 🟩 Contribution Activity
 
 <div align="center">
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Sohan-2807/Sohan-2807/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Sohan-2807/Sohan-2807/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    src="https://raw.githubusercontent.com/Sohan-2807/Sohan-2807/output/github-contribution-grid-snake.svg"
-    alt="GitHub Contribution Activity - Last 365 Days"
-    width="100%"
-  />
-</picture>
+  <img src="./contribution-calendar-365.svg" alt="365-Day Contribution Activity" width="100%" />
 </div>
 
 ---
