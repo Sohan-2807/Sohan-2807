@@ -64,7 +64,7 @@ jobs:
 
       - name: Update 365-Day Diagonal Glow Calendar
         env:
-          USERNAME: Sohan-2807
+          GH_USER: Sohan-2807
         run: python3 .github/scripts/generate_calendar.py
 
       - name: Commit & Push 3D SVG

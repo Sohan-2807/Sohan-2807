@@ -3,7 +3,7 @@ import re
 import urllib.request
 from datetime import datetime
 
-USERNAME = os.environ.get("USERNAME", "Sohan-2807")
+USERNAME = os.environ.get("GH_USER", "Sohan-2807")
 OUT_FILE = "contribution-calendar-365.svg"
 
 
@@ -81,7 +81,7 @@ def build_svg(days: list[tuple[str, int]]) -> str:
             )
         col_groups.append("".join(rects))
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" height="100%">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050608"/>
